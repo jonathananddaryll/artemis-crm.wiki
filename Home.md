@@ -6,4 +6,4 @@ This wiki serves to keep track of information related to the development of arte
 2) Documentation (deploy, duplicate, modify, contribute)
 3) Common feedback and updates
 
-[Current Development Roadmap](https://github.com/jonathananddaryll/artemis-crm/wiki/Roadmap-Draft)
+[Current Development Roadmap](https://github.com/jonathananddaryll/artemis-crm/wiki/Development-in-Progress-(Roadmap))
