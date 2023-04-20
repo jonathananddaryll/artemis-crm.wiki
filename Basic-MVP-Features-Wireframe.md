@@ -1,1 +1,1 @@
-![Documents Page](https://ibb.co/P4mnpZ0)
+![](https://ibb.co/P4mnpZ0)
